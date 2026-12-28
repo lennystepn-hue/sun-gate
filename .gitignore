@@ -1,0 +1,10 @@
+__pycache__/
+.ruff_cache/
+out/
+audio/vo/
+audio/sfx/
+audio/music/
+audio/*.wav
+*.mp4
+*.npy
+*.npz
